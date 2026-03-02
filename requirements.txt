@@ -1,0 +1,2 @@
+# CodingInterview - Python dependencies
+# Add any project dependencies here (e.g. pytest, black, mypy)
